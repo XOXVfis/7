@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autorynek",
+  "version": "${version}",
+  "name": "AutoRynek",
+  "description": "Skupuje tanie itemy z rynku i wystawia je drożej.",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.autorynek.AutoRynekClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
